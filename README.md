@@ -1,6 +1,6 @@
 # Web Development Showcase
 
-A responsive multi-page website built using HTML, CSS, and JavaScript.
+Web Development Showcase is a sample multi-page website created to demonstrate HTML, CSS, and basic JavaScript concepts. It includes navigation, forms, tables, media, responsive design, and basic interactivity.
 
 ## Features
 
